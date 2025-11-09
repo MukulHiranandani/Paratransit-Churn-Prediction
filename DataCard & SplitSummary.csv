@@ -1,0 +1,4 @@
+Dataset,Count,Percentage
+Training,"7,000",70%
+Testing,"3,000",30%
+\textbf{Total},"10,000",100%
